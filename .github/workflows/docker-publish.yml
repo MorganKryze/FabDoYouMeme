@@ -89,7 +89,7 @@ jobs:
             runner: ubuntu-24.04-arm
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       # GHCR requires lowercase image paths. github.repository_owner preserves
       # case (e.g. "MorganKryze"), so downcase it explicitly — otherwise the
